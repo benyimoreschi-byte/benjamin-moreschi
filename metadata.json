@@ -1,0 +1,6 @@
+{
+  "name": "Disciplina de Dioses",
+  "description": "Una aplicación de hábitos gamificada inspirada en Duolingo donde evolucionas de Humano a Deidad completando tus objetivos diarios y combatiendo la procrastinación con ayuda de una IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
